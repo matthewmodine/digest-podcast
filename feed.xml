@@ -13,6 +13,15 @@
 <itunes:type>episodic</itunes:type>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Thursday, December 31</title>
+<description>Daily news digest for Thursday, December 31, 2026. Links are in the email.</description>
+<pubDate>Thu, 31 Dec 2026 04:30:00 -0700</pubDate>
+<guid isPermaLink="false">digest-2026-12-31</guid>
+<enclosure url="https://matthewmodine.github.io/digest-podcast/digest-2026-12-31.mp3" length="5938328" type="audio/mpeg"/>
+<itunes:duration>1188</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Wednesday, December 30</title>
 <description>Daily news digest for Wednesday, December 30, 2026. Links are in the email.</description>
 <pubDate>Wed, 30 Dec 2026 04:30:00 -0700</pubDate>
